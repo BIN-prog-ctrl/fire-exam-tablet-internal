@@ -1,0 +1,771 @@
+[
+  {
+    "id": 364,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "干式自动喷水灭火系统，一个报警阀组控制的洒水喷头数不宜超过（ ）只。",
+    "options": [
+      "A. 300",
+      "B. 500",
+      "C. 800",
+      "D. 1000"
+    ],
+    "correct": "B. 500",
+    "analysis": ""
+  },
+  {
+    "id": 365,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "消防设施操作员的职业编码是（ ）。",
+    "options": [
+      "A. 4-07-05-04",
+      "B. 4-08-05-04",
+      "C. 3-07-05-04",
+      "D. 5-07-05-04"
+    ],
+    "correct": "A. 4-07-05-04",
+    "analysis": ""
+  },
+  {
+    "id": 366,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "甲类厂房之间的防火间距，不应小于（ ）。",
+    "options": [
+      "A. 12m",
+      "B. 20m",
+      "C. 30m",
+      "D. 50m"
+    ],
+    "correct": "B. 20m",
+    "analysis": ""
+  },
+  {
+    "id": 367,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "火灾报警控制器在关机时，正确的操作顺序是（ ）。",
+    "options": [
+      "A. 先主后备",
+      "B. 先备后主",
+      "C. 主备同时关",
+      "D. 无顺序要求"
+    ],
+    "correct": "B. 先备后主",
+    "analysis": ""
+  },
+  {
+    "id": 368,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "含碳量（ ）以上的物质燃烧时，带有大量黑烟。",
+    "options": [
+      "A. 30%",
+      "B. 40%",
+      "C. 50%",
+      "D. 60%"
+    ],
+    "correct": "D. 60%",
+    "analysis": ""
+  },
+  {
+    "id": 369,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "我国现行《劳动法》的颁布时间是（ ）。",
+    "options": [
+      "A. 1995年1月1日",
+      "B. 1995年5月1日",
+      "C. 1995年10月1日",
+      "D. 1996年1月1日"
+    ],
+    "correct": "A. 1995年1月1日",
+    "analysis": ""
+  },
+  {
+    "id": 370,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "消防泵控制盘上的转换开关旋至右档位时，代表（ ）。",
+    "options": [
+      "A. 1为主泵，2为备用泵",
+      "B. 2为主泵，1为备用泵",
+      "C. 1、2泵同时为主泵",
+      "D. 两台泵均不工作"
+    ],
+    "correct": "B. 2为主泵，1为备用泵",
+    "analysis": ""
+  },
+  {
+    "id": 371,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "我国现行标准中，难燃建筑材料属于（ ）级。",
+    "options": [
+      "A. A级",
+      "B. B1级",
+      "C. B2级",
+      "D. B3级"
+    ],
+    "correct": "B. B1级",
+    "analysis": ""
+  },
+  {
+    "id": 372,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "应急照明控制器在墙面上安装时，正面操作距离不应小于（ ）。",
+    "options": [
+      "A. 1.0m",
+      "B. 1.2m",
+      "C. 1.5m",
+      "D. 2.0m"
+    ],
+    "correct": "B. 1.2m",
+    "analysis": ""
+  },
+  {
+    "id": 373,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "火灾报警控制器的主电源，在正常断电后备用电源应能连续工作（ ）。",
+    "options": [
+      "A. 2h",
+      "B. 3h",
+      "C. 4h",
+      "D. 8h"
+    ],
+    "correct": "B. 3h",
+    "analysis": ""
+  },
+  {
+    "id": 374,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "消防水泵接合器的组件安装，首个安装的部件是（ ）。",
+    "options": [
+      "A. 接口",
+      "B. 本体",
+      "C. 止回阀",
+      "D. 安全阀"
+    ],
+    "correct": "A. 接口",
+    "analysis": ""
+  },
+  {
+    "id": 375,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "干式自动喷水灭火系统的适用环境温度范围是（ ）。",
+    "options": [
+      "A. 4~70℃",
+      "B. -5~4℃",
+      "C. 低于4℃或高于70℃",
+      "D. 低于0℃或高于60℃"
+    ],
+    "correct": "C. 低于4℃或高于70℃",
+    "analysis": ""
+  },
+  {
+    "id": 376,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "以下消防组件底边距地高度中，不属于1.3m-1.5m的是（ ）。",
+    "options": [
+      "A. 壁挂式火灾显示盘",
+      "B. 消防电话底边",
+      "C. 末端试水装置的标识",
+      "D. 卷帘控制器底边"
+    ],
+    "correct": "C. 末端试水装置的标识",
+    "analysis": ""
+  },
+  {
+    "id": 377,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "在进行建筑分类判定时，半地下室是指室外设计地面以上部分的高度不大于该建筑地下室净高的（ ）。",
+    "options": [
+      "A. 1/4",
+      "B. 1/3",
+      "C. 1/2",
+      "D. 2/3"
+    ],
+    "correct": "B. 1/3",
+    "analysis": ""
+  },
+  {
+    "id": 378,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "补气式消防稳压设施在使用时，其气压罐内呈现的状态是（ ）。",
+    "options": [
+      "A. 气、水分离",
+      "B. 气、水共存",
+      "C. 只有有压水",
+      "D. 只有有压气"
+    ],
+    "correct": "B. 气、水共存",
+    "analysis": ""
+  },
+  {
+    "id": 379,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "火灾显示盘的信息显示中，级别最低、排在最后显示的是（ ）。",
+    "options": [
+      "A. 火灾报警",
+      "B. 监管报警",
+      "C. 故障报警",
+      "D. 屏蔽报警"
+    ],
+    "correct": "C. 故障报警",
+    "analysis": ""
+  },
+  {
+    "id": 380,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "防火卷帘按材质分类时，不包含以下哪种（ ）。",
+    "options": [
+      "A. 钢质防火卷帘",
+      "B. 无机纤维复合防火卷帘",
+      "C. 特级防火卷帘",
+      "D. 侧向式防火卷帘"
+    ],
+    "correct": "D. 侧向式防火卷帘",
+    "analysis": ""
+  },
+  {
+    "id": 381,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "水力警铃在进行喷淋测试时，在距离水力警铃3m处，其声压级不应低于（ ）。",
+    "options": [
+      "A. 60dB",
+      "B. 70dB",
+      "C. 85dB",
+      "D. 115dB"
+    ],
+    "correct": "B. 70dB",
+    "analysis": ""
+  },
+  {
+    "id": 382,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "在消防火灾报警系统中，字母符号“P”通常代表（ ）。",
+    "options": [
+      "A. 监管类型",
+      "B. 压力开关",
+      "C. 水流指示器",
+      "D. 楼层显示器"
+    ],
+    "correct": "B. 压力开关",
+    "analysis": ""
+  },
+  {
+    "id": 383,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "在重要建筑构件耐火极限要求中，楼梯间和前室的墙耐火极限不低于（ ）小时。",
+    "options": [
+      "A. 1.00h",
+      "B. 2.00h",
+      "C. 3.00h",
+      "D. 4.00h"
+    ],
+    "correct": "B. 2.00h",
+    "analysis": ""
+  },
+  {
+    "id": 384,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "一类高层民用建筑和地下民用建筑，其耐火等级不应低于（ ）。",
+    "options": [
+      "A. 一级",
+      "B. 二级",
+      "C. 三级",
+      "D. 四级"
+    ],
+    "correct": "A. 一级",
+    "analysis": ""
+  },
+  {
+    "id": 385,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "根据规定，消防设施操作员职业共设有（ ）个职业方向。",
+    "options": [
+      "A. 2",
+      "B. 4",
+      "C. 5",
+      "D. 6"
+    ],
+    "correct": "A. 2",
+    "analysis": ""
+  },
+  {
+    "id": 386,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "电气火灾监控器在接收到报警信号后，发出声光报警信号的时间应在（ ）内。",
+    "options": [
+      "A. 3s",
+      "B. 10s",
+      "C. 30s",
+      "D. 100s"
+    ],
+    "correct": "B. 10s",
+    "analysis": ""
+  },
+  {
+    "id": 387,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "机械加压送风系统运行时，送风口的风速不应大于（ ）。",
+    "options": [
+      "A. 5m/s",
+      "B. 7m/s",
+      "C. 10m/s",
+      "D. 15m/s"
+    ],
+    "correct": "B. 7m/s",
+    "analysis": ""
+  },
+  {
+    "id": 388,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "高度不大于（ ）的民用住宅建筑属于单多层建筑。",
+    "options": [
+      "A. 24m",
+      "B. 27m",
+      "C. 50m",
+      "D. 54m"
+    ],
+    "correct": "B. 27m",
+    "analysis": ""
+  },
+  {
+    "id": 389,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "消防稳压气压罐的启泵次数不大于（ ）。",
+    "options": [
+      "A. 15次/h",
+      "B. 30次/h",
+      "C. 50次/h",
+      "D. 100次/h"
+    ],
+    "correct": "A. 15次/h",
+    "analysis": ""
+  },
+  {
+    "id": 390,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "手提式干粉灭火器出厂期满（ ）年，应进行首次维修。",
+    "options": [
+      "A. 3",
+      "B. 5",
+      "C. 6",
+      "D. 10"
+    ],
+    "correct": "B. 5",
+    "analysis": ""
+  },
+  {
+    "id": 391,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "湿式系统报警阀组的排水立管管径不应小于（ ）。",
+    "options": [
+      "A. 50mm",
+      "B. 75mm",
+      "C. 100mm",
+      "D. 150mm"
+    ],
+    "correct": "C. 100mm",
+    "analysis": ""
+  },
+  {
+    "id": 392,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "在危化品气体储存中，储存爆炸极限小于（ ）的气体为甲类危险性。",
+    "options": [
+      "A. 10%",
+      "B. 12%",
+      "C. 15%",
+      "D. 20%"
+    ],
+    "correct": "A. 10%",
+    "analysis": ""
+  },
+  {
+    "id": 393,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "医疗建筑内设置的疏散走道，其净宽度不应小于（ ）。",
+    "options": [
+      "A. 1.1m",
+      "B. 1.2m",
+      "C. 1.3m",
+      "D. 1.4m"
+    ],
+    "correct": "C. 1.3m",
+    "analysis": ""
+  },
+  {
+    "id": 394,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "二级耐火等级的乙类厂房，最多允许建（ ）层。",
+    "options": [
+      "A. 2",
+      "B. 4",
+      "C. 6",
+      "D. 8"
+    ],
+    "correct": "C. 6",
+    "analysis": ""
+  },
+  {
+    "id": 395,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "在民用建筑中，公共场所设置的消防应急广播扬声器，其额定功率不应小于（ ）。",
+    "options": [
+      "A. 1W",
+      "B. 3W",
+      "C. 5W",
+      "D. 10W"
+    ],
+    "correct": "B. 3W",
+    "analysis": ""
+  },
+  {
+    "id": 396,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "自动喷水灭火系统，各种不同规格的备用喷头不应小于总数的1%，且均不应小于（ ）个。",
+    "options": [
+      "A. 5",
+      "B. 10",
+      "C. 15",
+      "D. 20"
+    ],
+    "correct": "B. 10",
+    "analysis": ""
+  },
+  {
+    "id": 397,
+    "type": "single",
+    "sectionId": "single",
+    "stem": "在各类逃生疏散辅助器材中，逃生绳的最大保护高度不应大于（ ）。",
+    "options": [
+      "A. 6m",
+      "B. 15m",
+      "C. 30m",
+      "D. 60m"
+    ],
+    "correct": "A. 6m",
+    "analysis": ""
+  },
+  {
+    "id": 398,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "下列火灾发生时，分别属于B类和F类火灾的有（ ）。",
+    "options": [
+      "A. 木材火灾",
+      "B. 汽油火灾",
+      "C. 煤气火灾",
+      "D. 钠金属火灾",
+      "E. 动植物油脂火灾"
+    ],
+    "correct": [
+      "B. 汽油火灾",
+      "E. 动植物油脂火灾"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 399,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "关于预作用自动喷水灭火系统的适用范围，以下正确的有（ ）。",
+    "options": [
+      "A. 系统处于准工作状态严禁误喷的场所",
+      "B. 系统处于准工作状态严禁管道充水的场所",
+      "C. 用于替代干式系统的场所",
+      "D. 火灾水平蔓延快、闭式喷头开放不急时的场所",
+      "E. 室内净空高度超过闭式系统允许高度的场所"
+    ],
+    "correct": [
+      "A. 系统处于准工作状态严禁误喷的场所",
+      "B. 系统处于准工作状态严禁管道充水的场所",
+      "C. 用于替代干式系统的场所"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 400,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "水喷雾灭火系统的主要灭火机理包括（ ）。",
+    "options": [
+      "A. 稀释",
+      "B. 表面冷却",
+      "C. 窒息",
+      "D. 乳化",
+      "E. 隔离"
+    ],
+    "correct": [
+      "A. 稀释",
+      "B. 表面冷却",
+      "C. 窒息",
+      "D. 乳化"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 401,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "根据规定，我国消防行业职业的主要特征包括（ ）。",
+    "options": [
+      "A. 社会性",
+      "B. 稳定性",
+      "C. 目的性",
+      "D. 规范性",
+      "E. 娱乐性"
+    ],
+    "correct": [
+      "A. 社会性",
+      "B. 稳定性",
+      "C. 目的性",
+      "D. 规范性"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 402,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "在火灾发生和发展中，固体物质主要的燃烧方式有（ ）。",
+    "options": [
+      "A. 表面燃烧",
+      "B. 分解燃烧",
+      "C. 蒸发燃烧",
+      "D. 阴燃",
+      "E. 扩散燃烧"
+    ],
+    "correct": [
+      "A. 表面燃烧",
+      "B. 分解燃烧",
+      "C. 蒸发燃烧",
+      "D. 阴燃"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 403,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "下列清（污）水池或池体中，可以作为消防备用水源的有（ ）。",
+    "options": [
+      "A. 雨水清水池",
+      "B. 中水清水池",
+      "C. 游泳池",
+      "D. 水景池",
+      "E. 工业废水池"
+    ],
+    "correct": [
+      "A. 雨水清水池",
+      "B. 中水清水池",
+      "C. 游泳池",
+      "D. 水景池"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 404,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "按照产生的原因和性质分类，爆炸可分为（ ）。",
+    "options": [
+      "A. 化学爆炸",
+      "B. 物理爆炸",
+      "C. 核爆炸",
+      "D. 金属爆炸",
+      "E. 粉尘爆炸"
+    ],
+    "correct": [
+      "A. 化学爆炸",
+      "B. 物理爆炸",
+      "C. 核爆炸"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 405,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "根据建筑规划，消防车道在建筑总平面布局中的形式包括（ ）。",
+    "options": [
+      "A. 环形消防车道",
+      "B. 尽头式消防车道",
+      "C. 穿过建筑的消防车道",
+      "D. 消防水源地消防车道",
+      "E. 室内双向消防车道"
+    ],
+    "correct": [
+      "A. 环形消防车道",
+      "B. 尽头式消防车道",
+      "C. 穿过建筑的消防车道",
+      "D. 消防水源地消防车道"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 406,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "我国消防安全管理工作的主要特点包括（ ）。",
+    "options": [
+      "A. 社会性",
+      "B. 行政性",
+      "C. 经常性",
+      "D. 技术性",
+      "E. 临时性"
+    ],
+    "correct": [
+      "A. 社会性",
+      "B. 行政性",
+      "C. 经常性",
+      "D. 技术性"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 407,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "自动喷水灭火系统的设置场所，其火灾危险等级可分为（ ）。",
+    "options": [
+      "A. 轻危险级",
+      "B. 中危险级",
+      "C. 严重危险级",
+      "D. 仓库火灾危险级",
+      "E. 特别危险级"
+    ],
+    "correct": [
+      "A. 轻危险级",
+      "B. 中危险级",
+      "C. 严重危险级",
+      "D. 仓库火灾危险级"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 408,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "火灾自动报警系统中，典型的火灾报警触发器件包括（ ）。",
+    "options": [
+      "A. 手动火灾报警按钮",
+      "B. 点型感烟火灾探测器",
+      "C. 红外火焰探测器",
+      "D. 消防联动控制器",
+      "E. 应急广播扬声器"
+    ],
+    "correct": [
+      "A. 手动火灾报警按钮",
+      "B. 点型感烟火灾探测器",
+      "C. 红外火焰探测器"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 409,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "消防设施操作员职业道德的主要特征有（ ）。",
+    "options": [
+      "A. 适用范围上的有限性",
+      "B. 表现形式的多样性",
+      "C. 鲜明的行业性",
+      "D. 一定的强制性",
+      "E. 完全的无约束性"
+    ],
+    "correct": [
+      "A. 适用范围上的有限性",
+      "B. 表现形式的多样性",
+      "C. 鲜明的行业性",
+      "D. 一定的强制性"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 410,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "火灾发生时，热量在建筑内向周围传播的途径包括（ ）。",
+    "options": [
+      "A. 热传导",
+      "B. 热对流",
+      "C. 热辐射",
+      "D. 热传播",
+      "E. 热散失"
+    ],
+    "correct": [
+      "A. 热传导",
+      "B. 热对流",
+      "C. 热辐射"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 411,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "消防泵组及电气控制柜的日常保养项目，包括以下哪些（ ）。",
+    "options": [
+      "A. 控制柜工作环境和外观",
+      "B. 控制柜功能",
+      "C. 控制柜电气部件",
+      "D. 泵组本体",
+      "E. 高位消防水箱"
+    ],
+    "correct": [
+      "A. 控制柜工作环境和外观",
+      "B. 控制柜功能",
+      "C. 控制柜电气部件",
+      "D. 泵组本体"
+    ],
+    "analysis": ""
+  },
+  {
+    "id": 412,
+    "type": "multiple",
+    "sectionId": "multiple",
+    "stem": "关于欧姆定律，其主要的适用范围包括（ ）。",
+    "options": [
+      "A. 纯电阻电路",
+      "B. 金属导电",
+      "C. 电解液导电",
+      "D. 气体导电",
+      "E. 半导体电路"
+    ],
+    "correct": [
+      "A. 纯电阻电路",
+      "B. 金属导电",
+      "C. 电解液导电"
+    ],
+    "analysis": ""
+  }
+]

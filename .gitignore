@@ -1,0 +1,27 @@
+# Dependencies and generated frontend output
+node_modules/
+dist/
+
+# Runtime secrets and private authorization data
+.env
+.env.local
+.env.*.local
+server/data/
+
+# Local deployment artifacts and backups
+artifact-work/
+backups/
+outputs/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs and editor/OS files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]

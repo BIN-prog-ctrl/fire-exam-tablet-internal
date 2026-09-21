@@ -1,0 +1,16 @@
+{
+  "questionCount": 131,
+  "sourceRange": [
+    280,
+    412
+  ],
+  "singleChoice": 107,
+  "multipleChoice": 17,
+  "trueFalse": 7,
+  "duplicateSourceNumbers": [],
+  "missingSourceNumbers": [
+    369,
+    392
+  ],
+  "parseErrors": []
+}
